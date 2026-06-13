@@ -1,0 +1,87 @@
+/* FAQ Component Styles */
+.faq-accordion {
+  max-width: 800px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.faq-item {
+  border: 1px solid var(--card-border);
+  border-radius: 12px;
+  background-color: var(--card-bg);
+  backdrop-filter: blur(8px);
+  padding: 18px 25px;
+  transition: var(--transition-smooth);
+}
+
+.faq-item:hover {
+  border-color: rgba(59, 130, 246, 0.3);
+  box-shadow: 0 4px 15px var(--glow-accent);
+}
+
+.faq-question-btn {
+  background: transparent;
+  border: none;
+  width: 100%;
+  text-align: left;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-family: var(--font-heading);
+  font-weight: 700;
+  font-size: 1.15rem;
+  color: var(--text-primary);
+  padding: 0;
+  cursor: pointer;
+  transition: var(--transition-smooth);
+}
+
+.faq-question-btn:hover {
+  color: #3b82f6;
+}
+
+.faq-toggle-icon {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background-color: rgba(0, 0, 0, 0.03);
+  color: var(--text-primary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1rem;
+  transition: var(--transition-smooth);
+}
+
+[data-bs-theme="dark"] .faq-toggle-icon {
+  background-color: rgba(255, 255, 255, 0.04);
+}
+
+.faq-question-btn.active .faq-toggle-icon {
+  transform: rotate(45deg);
+  background-color: #3b82f6;
+  color: #ffffff;
+  box-shadow: 0 0 10px rgba(59, 130, 246, 0.3);
+}
+
+.faq-answer-panel {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  padding-right: 40px;
+}
+
+.faq-answer-panel.show {
+  max-height: 200px;
+}
+
+.faq-answer-text {
+  font-size: 0.95rem;
+  color: var(--text-secondary);
+  line-height: 1.6;
+  padding-top: 15px;
+  border-top: 1px solid var(--card-border);
+  margin-top: 15px;
+}

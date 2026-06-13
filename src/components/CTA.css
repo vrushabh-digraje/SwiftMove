@@ -1,0 +1,21 @@
+/* CTA Component Styles */
+.cta-section {
+  position: relative;
+}
+
+.cta-glass-panel {
+  border-radius: var(--border-radius-lg);
+  border: 1px solid var(--card-border);
+  background: linear-gradient(135deg, rgba(59, 130, 246, 0.03) 0%, rgba(255, 94, 20, 0.03) 100%);
+  backdrop-filter: blur(25px);
+  -webkit-backdrop-filter: blur(25px);
+}
+
+.cta-glass-panel h2 {
+  font-weight: 800;
+  letter-spacing: -0.03em;
+}
+
+.cta-glass-panel p {
+  line-height: 1.65;
+}

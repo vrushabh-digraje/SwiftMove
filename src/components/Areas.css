@@ -1,0 +1,44 @@
+/* Areas Component Styles */
+.areas-section {
+  position: relative;
+}
+
+.area-card {
+  border-radius: var(--border-radius-lg);
+  border: 1px solid var(--card-border);
+}
+
+.area-card:hover {
+  border-color: rgba(59, 130, 246, 0.2);
+}
+
+.area-icon-box {
+  width: 50px;
+  height: 50px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.bg-orange-glow {
+  background-color: rgba(255, 94, 20, 0.12);
+}
+
+.area-routes-list li {
+  background-color: rgba(15, 23, 42, 0.02);
+  border-color: var(--card-border) !important;
+  transition: var(--transition-smooth);
+}
+
+[data-bs-theme="dark"] .area-routes-list li {
+  background-color: rgba(255, 255, 255, 0.01);
+}
+
+.area-routes-list li:hover {
+  background-color: var(--navy-light) !important;
+  border-color: var(--primary-orange) !important;
+  transform: translateX(4px);
+  box-shadow: 0 4px 15px rgba(255, 94, 20, 0.05);
+}

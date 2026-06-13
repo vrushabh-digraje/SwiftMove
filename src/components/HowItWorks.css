@@ -1,0 +1,82 @@
+/* HowItWorks Component Styles */
+.timeline-wrapper {
+  position: relative;
+}
+
+/* Glowing connecting track line */
+.timeline-line-glow {
+  position: absolute;
+  top: 50%;
+  left: 5%;
+  right: 5%;
+  height: 3px;
+  background: linear-gradient(90deg, var(--accent-blue) 0%, var(--primary-orange) 50%, var(--accent-purple) 100%);
+  opacity: 0.15;
+  transform: translateY(-50%);
+  z-index: 1;
+}
+
+[data-bs-theme="dark"] .timeline-line-glow {
+  opacity: 0.25;
+}
+
+.timeline-step-col {
+  position: relative;
+  z-index: 5;
+}
+
+.timeline-step-card {
+  border-radius: var(--border-radius-md);
+  transition: var(--transition-smooth);
+  border: 1px solid var(--card-border);
+}
+
+.timeline-step-card:hover {
+  transform: translateY(-8px);
+  border-color: var(--primary-orange);
+  box-shadow: var(--shadow-lg), 0 15px 30px -10px var(--glow-orange);
+}
+
+.step-num-badge {
+  position: absolute;
+  top: -15px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: linear-gradient(135deg, var(--primary-orange) 0%, #ff854d 100%);
+  color: #ffffff;
+  font-family: var(--font-heading);
+  font-weight: 700;
+  font-size: 0.8rem;
+  padding: 4px 14px;
+  border-radius: 50px;
+  box-shadow: 0 4px 10px var(--glow-orange);
+  z-index: 10;
+}
+
+.step-icon-box {
+  width: 54px;
+  height: 54px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: var(--transition-smooth);
+}
+
+.timeline-step-card:hover .step-icon-box {
+  background-color: var(--primary-orange) !important;
+  color: #ffffff !important;
+  transform: scale(1.08) rotate(10deg);
+  box-shadow: 0 4px 15px var(--glow-orange);
+}
+
+/* Desktop layout line positioning overrides */
+@media (max-width: 991.98px) {
+  .timeline-line-glow {
+    display: none; /* Hide timeline track on stacked columns */
+  }
+  
+  .timeline-step-card {
+    padding-top: 2rem !important;
+  }
+}

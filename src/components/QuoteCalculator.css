@@ -1,0 +1,142 @@
+/* QuoteCalculator Wizard Styles */
+.quote-calculator-section {
+  position: relative;
+}
+
+/* Progress bar container */
+.wizard-progress-container {
+  position: relative;
+  margin-bottom: 45px;
+}
+
+.wizard-progress-container::before {
+  content: "";
+  position: absolute;
+  top: 18px;
+  left: 0;
+  right: 0;
+  height: 4px;
+  background-color: var(--card-border);
+  z-index: 1;
+  border-radius: 2px;
+}
+
+.wizard-progress-bar-glow {
+  position: absolute;
+  top: 18px;
+  left: 0;
+  height: 4px;
+  background: linear-gradient(90deg, var(--accent-blue) 0%, var(--primary-orange) 100%);
+  z-index: 2;
+  border-radius: 2px;
+  transition: width 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+  box-shadow: 0 0 10px rgba(255, 94, 20, 0.2);
+}
+
+.wizard-step-circle {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background-color: var(--navy-light);
+  border: 4px solid var(--card-border);
+  z-index: 3;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 800;
+  font-size: 0.95rem;
+  transition: var(--transition-smooth);
+  color: var(--text-secondary);
+}
+
+.wizard-step-circle.active {
+  border-color: var(--accent-blue);
+  background-color: var(--accent-blue);
+  color: #ffffff;
+  box-shadow: 0 0 20px var(--glow-accent);
+}
+
+.wizard-step-circle.completed {
+  border-color: var(--primary-orange);
+  background-color: var(--primary-orange);
+  color: #ffffff;
+  box-shadow: 0 0 20px var(--glow-orange);
+}
+
+/* Custom check switches */
+.glow-switch-box {
+  cursor: pointer;
+  padding: 16px 20px;
+  border-radius: 12px;
+  border: 1px solid var(--card-border);
+  background-color: rgba(15, 23, 42, 0.02);
+  transition: var(--transition-smooth);
+}
+
+[data-bs-theme="dark"] .glow-switch-box {
+  background-color: rgba(255, 255, 255, 0.01);
+}
+
+.glow-switch-box:hover,
+.glow-switch-box.active {
+  border-color: var(--accent-blue);
+  background-color: rgba(59, 130, 246, 0.04);
+  box-shadow: 0 4px 15px rgba(59, 130, 246, 0.04);
+}
+
+/* Pricing Invoice receipt */
+.pricing-receipt-card {
+  background: linear-gradient(135deg, rgba(59, 130, 246, 0.02) 0%, rgba(255, 94, 20, 0.02) 100%);
+  border: 1px dashed rgba(59, 130, 246, 0.3) !important;
+}
+
+.border-dashed {
+  border-style: dashed !important;
+}
+
+.price-counter {
+  font-family: var(--font-heading);
+  font-weight: 800;
+  font-size: 1.8rem;
+  line-height: 1.1;
+}
+
+.badge-shield-circle {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.1rem;
+}
+
+/* Hotline Promos */
+.hotline-promo-card {
+  background: linear-gradient(135deg, var(--primary-orange) 0%, #ff8c52 100%);
+  box-shadow: 0 10px 25px rgba(255, 94, 20, 0.25);
+  animation: pulse-glow 2s infinite;
+}
+
+.hotline-phone-link {
+  color: #ffffff;
+  font-family: var(--font-heading);
+  font-size: 1.15rem;
+  text-decoration: none;
+  transition: var(--transition-smooth);
+}
+
+.hotline-phone-link:hover {
+  transform: translateY(-2px);
+  opacity: 0.95;
+}
+
+/* Range input styling overrides */
+.custom-slider::-webkit-slider-thumb {
+  background: var(--primary-orange) !important;
+  box-shadow: 0 0 10px var(--glow-orange);
+}
+
+.custom-slider::-moz-range-thumb {
+  background: var(--primary-orange) !important;
+}

@@ -1,0 +1,67 @@
+/* StatsBanner Component Styles */
+.stats-banner-section {
+  z-index: 15;
+  margin-top: -50px;
+}
+
+.stats-floating-bar {
+  background: var(--card-bg);
+  border: 1px solid var(--card-border);
+  backdrop-filter: blur(25px);
+  -webkit-backdrop-filter: blur(25px);
+  border-radius: var(--border-radius-md);
+  box-shadow: var(--shadow-lg);
+  position: relative;
+}
+
+.stats-floating-bar:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-lg), 0 15px 30px rgba(59, 130, 246, 0.08);
+}
+
+.stat-banner-icon {
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.35rem;
+  flex-shrink: 0;
+  transition: var(--transition-smooth);
+}
+
+.stat-banner-card:hover .stat-banner-icon {
+  transform: scale(1.1) rotate(10deg);
+  background-color: var(--primary-orange) !important;
+  color: #ffffff !important;
+}
+
+.stats-banner-number {
+  font-family: var(--font-heading);
+  font-weight: 800;
+  font-size: 2.1rem;
+  line-height: 1.1;
+  margin-bottom: 2px;
+}
+
+.stats-banner-label {
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+  font-weight: 600;
+  letter-spacing: -0.01em;
+}
+
+/* Add dividers between columns for desktop layout */
+@media (min-width: 992px) {
+  .stat-banner-card:not(:last-child) {
+    border-right: 1px solid var(--card-border);
+  }
+}
+
+@media (max-width: 991.98px) {
+  .stats-banner-section {
+    margin-top: 0;
+    padding: 30px 0;
+  }
+}

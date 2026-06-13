@@ -1,0 +1,160 @@
+/* Hero Component Styles */
+.hero-section {
+  padding-top: 40px;
+  padding-bottom: 80px;
+}
+
+.min-vh-100-minus-nav {
+  min-height: calc(100vh - 80px);
+  display: flex;
+  align-items: center;
+}
+
+/* Trust Pill Badge style */
+.hero-trust-badge {
+  background: rgba(59, 130, 246, 0.05);
+  border: 1px solid rgba(59, 130, 246, 0.15);
+  border-radius: 50px;
+  padding: 6px 16px 6px 6px;
+  gap: 10px;
+  transition: var(--transition-smooth);
+}
+
+[data-bs-theme="dark"] .hero-trust-badge {
+  background: rgba(59, 130, 246, 0.1);
+}
+
+.hero-trust-badge:hover {
+  border-color: rgba(255, 94, 20, 0.3);
+  background: rgba(255, 94, 20, 0.05);
+}
+
+.trust-icon-wrapper {
+  background-color: var(--primary-orange);
+  color: #ffffff;
+  border-radius: 50%;
+  width: 28px;
+  height: 28px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.95rem;
+  box-shadow: 0 4px 10px var(--glow-orange);
+}
+
+/* Fonts and Titles */
+.hero-title {
+  letter-spacing: -0.04em;
+  font-weight: 800;
+  color: var(--text-primary);
+}
+
+.hero-subtitle {
+  font-size: 1.15rem;
+  line-height: 1.65;
+  color: var(--text-secondary);
+}
+
+/* Image Wrappers and Floating Badges */
+.hero-img-wrapper {
+  max-width: 500px;
+  width: 100%;
+}
+
+.image-frame-container {
+  overflow: hidden;
+  border-radius: var(--border-radius-lg);
+  border: 4px solid var(--navy-light);
+  box-shadow: var(--shadow-lg);
+  transition: var(--transition-smooth);
+  background: var(--navy-light);
+}
+
+.hero-img-wrapper:hover .image-frame-container {
+  transform: translateY(-8px) rotate(1deg);
+  border-color: var(--primary-orange);
+  box-shadow: 0 30px 60px -15px rgba(255, 94, 20, 0.2);
+}
+
+.hero-img {
+  transition: var(--transition-smooth);
+}
+
+.hero-floating-badge {
+  position: absolute;
+  background: var(--card-bg);
+  border: 1px solid var(--card-border);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border-radius: var(--border-radius-md);
+  padding: 12px 18px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  box-shadow: var(--shadow-md);
+  z-index: 10;
+  transition: var(--transition-smooth);
+}
+
+.badge-top-right {
+  top: 30px;
+  right: -30px;
+  animation: float-slow 8s infinite ease-in-out;
+}
+
+.badge-bottom-left {
+  bottom: 30px;
+  left: -30px;
+  animation: float-slow 10s infinite ease-in-out alternate;
+}
+
+.hero-img-wrapper:hover .hero-floating-badge {
+  transform: scale(1.03);
+}
+
+.icon-circle {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.1rem;
+}
+
+.bg-success-glow {
+  background-color: rgba(25, 135, 84, 0.12);
+}
+
+.bg-blue-glow {
+  background-color: rgba(59, 130, 246, 0.12);
+}
+
+/* Animations and phone indicators */
+.phone-ring-icon {
+  animation: telephone-shake 2s infinite ease-in-out;
+}
+
+@keyframes telephone-shake {
+  0%, 100% { transform: rotate(0deg); }
+  5%, 15%, 25% { transform: rotate(10deg) scale(1.1); }
+  10%, 20%, 30% { transform: rotate(-10deg) scale(1.1); }
+  35% { transform: rotate(0deg); }
+}
+
+.hero-stats-grid .stat-col {
+  position: relative;
+}
+
+/* Desktop horizontal lines separating stats */
+@media (min-width: 576px) {
+  .hero-stats-grid .stat-col:not(:last-child)::after {
+    content: "";
+    position: absolute;
+    top: 20%;
+    right: 0;
+    height: 60%;
+    width: 1px;
+    background-color: var(--card-border);
+  }
+}
